@@ -1,0 +1,11 @@
+{
+  "name": "livre-joseph-lardies",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash"
+  },
+  "routes": [
+    { "pattern": "joseph.lardies.fr", "custom_domain": true }
+  ]
+}
